@@ -1,0 +1,13 @@
+Projeto final de desenvolvimento de um Aplicativo de pontos turísticos de Suzano!
+Dez pontos turísticos. De 0 a 3 
+
+Parque Municipal Max Feffer
+Casarão da Memória
+Suzano Shopping
+Magic City
+Viveiro Municipal
+Blue Beach
+Capela Nossa Senhora da Piedade
+Praça Cidade das Flores
+Templo Budista Nambei Shingonshu
+Pavilhão da Cultura Afro-Brasileira Zumbi dos Palmares
